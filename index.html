@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portal Estudiantes UNAB</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo" aria-hidden="true">
+                <div class="logo-icon">U</div>
+                <span>Portal UNAB</span>
+            </div>
+
+            <nav aria-label="Menú principal">
+                <ul>
+                    <li><a href="#" data-target="inicio">Inicio</a></li>
+                    <li><a href="#" data-target="perfil">Mi Perfil</a></li>
+                    <li><a href="#" data-target="materias">Materias</a></li>
+                    <li><a href="#" data-target="historial">Historial</a></li>
+                    <li><a href="#" data-target="eventos">Eventos</a></li>
+                    <li><a href="#" data-target="metas">Metas</a></li>
+                    <li><a href="#" data-target="noticias">Noticias</a></li>
+					<li><a href="#" data-target="galeria">Galería</a></li>
+                    <li><a href="#" data-target="info">Información</a></li>
+                </ul>
+            </nav>
+
+            <div class="login-status" aria-live="polite">
+                <div class="user-icon" aria-hidden="true">E</div>
+                <span id="userName">Estudiante</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="page-section active" aria-labelledby="titulo-inicio">
+            <div class="hero">
+                <h1 id="titulo-inicio">🎓 Bienvenido al Portal Estudiantil UNAB</h1>
+                <p>Gestiona tu información académica, consulta tus horarios y regístrate en eventos</p>
+            </div>
+
+            <!-- Consejo del día -->
+            <aside class="consejo-card" aria-label="Consejo del día">
+                <h3>💡 Consejo del Día</h3>
+                <p id="consejoDia"></p>
+            </aside>
+
+            <div class="dashboard" role="region" aria-label="Accesos rápidos">
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">👤</div>
+                    <h3>Mi Perfil</h3>
+                    <p>Visualiza y actualiza tu información personal y académica</p>
+                    <button class="btn" data-target="perfil">Ver Perfil</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">📚</div>
+                    <h3>Mis Materias</h3>
+                    <p>Consulta las materias que estás cursando este semestre</p>
+                    <button class="btn" data-target="materias">Ver Materias</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">📜</div>
+                    <h3>Historial Académico</h3>
+                    <p>Revisa las materias que ya has completado</p>
+                    <button class="btn" data-target="historial">Ver Historial</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">🎉</div>
+                    <h3>Eventos</h3>
+                    <p>Descubre y regístrate en eventos disponibles</p>
+                    <button class="btn" data-target="eventos">Ver Eventos</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">🎯</div>
+                    <h3>Mis Metas</h3>
+                    <p>Define y da seguimiento a tus metas personales</p>
+                    <button class="btn" data-target="metas">Ver Metas</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">📰</div>
+                    <h3>Noticias</h3>
+                    <p>Mantente informado de las últimas noticias institucionales</p>
+                    <button class="btn" data-target="noticias">Ver Noticias</button>
+                </div>
+				
+				<div class="card">
+					<div class="card-icon" aria-hidden="true">🖼️</div>
+					<h3>Galería de Imágenes</h3>
+					<p>Explora recuerdos y momentos destacados de la UNAB</p>
+					<button class="btn" data-target="galeria">Ver Galería</button>
+				</div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">💬</div>
+                    <h3>Soporte</h3>
+                    <p>Envía tus sugerencias o reporta algún problema</p>
+                    <button class="btn" id="btnSoporte">Contactar</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">ℹ️</div>
+                    <h3>Información</h3>
+                    <p>Reglamentos, FAQ y más sobre la UNAB</p>
+                    <button class="btn" data-target="info">Ver Más</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERFIL -->
+        <section id="perfil" class="page-section" aria-labelledby="titulo-perfil">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-perfil">Mi Perfil - Información Personal</h2>
+                </div>
+
+                <div class="perfil-card">
+                    <div class="perfil-avatar" aria-hidden="true">
+                        <span id="profileInitials">ES</span>
+                    </div>
+
+                    <div class="perfil-info">
+                        <h3 id="profileName">Estudiante UNAB</h3>
+                        <p id="profileProgram">Ingeniería de Sistemas - UNAB</p>
+                        <p id="profileId">ID Estudiantil: 000123456</p>
+                    </div>
+                </div>
+
+                <div class="perfil-grid">
+                    <div class="perfil-item">
+                        <label>Correo Institucional</label>
+                        <p id="profileEmail">estudiante@unab.edu.co</p>
+                    </div>
+                    <div class="perfil-item">
+                        <label>Teléfono</label>
+                        <p id="profilePhone">300 123 4567</p>
+                    </div>
+                    <div class="perfil-item">
+                        <label>Semestre Actual</label>
+                        <p id="profileSemester">5°</p>
+                    </div>
+                    <div class="perfil-item">
+                        <label>Estado</label>
+                        <p>Activo</p>
+                    </div>
+                    <div class="perfil-item">
+                        <label>Facultad</label>
+                        <p>Ingeniería</p>
+                    </div>
+                    <div class="perfil-item">
+                        <label>Periodo de Ingreso</label>
+                        <p>2023-1</p>
+                    </div>
+                </div>
+
+                <!-- 🔹 Nueva cajita Crear Usuario (no rompe nada) -->
+                <div class="perfil-create-card" id="btnCrearUsuario">
+                    <h3>➕ Crear Nuevo Usuario</h3>
+                    <p>Haz clic aquí para registrar tus datos personales en tu perfil.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MATERIAS -->
+        <section id="materias" class="page-section" aria-labelledby="titulo-materias">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-materias">📚 Materias del Semestre Actual</h2>
+                </div>
+
+                <div class="materias-grid">
+                    <article class="materia-card">
+                        <h4>Matemáticas</h4>
+                        <p><strong>Código:</strong> MAT301</p>
+                        <p><strong>Profesor:</strong> Dr. Carlos Mendoza</p>
+                        <p><strong>Horario:</strong> Lunes y Miércoles 8:00-10:00 AM</p>
+                        <p><strong>Créditos:</strong> 4</p>
+                    </article>
+
+                    <article class="materia-card">
+                        <h4>Física</h4>
+                        <p><strong>Código:</strong> FIS201</p>
+                        <p><strong>Profesor:</strong> Ing. María González</p>
+                        <p><strong>Horario:</strong> Martes y Jueves 10:00-12:00 PM</p>
+                        <p><strong>Créditos:</strong> 4</p>
+                    </article>
+
+                    <article class="materia-card">
+                        <h4>Humanas</h4>
+                        <p><strong>Código:</strong> HUM101</p>
+                        <p><strong>Profesor:</strong> Dr. Luis Martínez</p>
+                        <p><strong>Horario:</strong> Viernes 2:00-4:00 PM</p>
+                        <p><strong>Créditos:</strong> 3</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORIAL -->
+        <section id="historial" class="page-section" aria-labelledby="titulo-historial">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-historial">📜 Historial Académico</h2>
+                </div>
+
+                <h3 class="subtitulo">Materias Completadas</h3>
+                <div class="historial-grid">
+                    <div class="historial-item">
+                        <div>
+                            <strong>Música</strong>
+                            <p class="muted">MUS101 - 3 Créditos</p>
+                        </div>
+                        <span class="nota-badge">4.5</span>
+                    </div>
+
+                    <div class="historial-item">
+                        <div>
+                            <strong>Diseño de Interfaz</strong>
+                            <p class="muted">DIS201 - 4 Créditos</p>
+                        </div>
+                        <span class="nota-badge">4.8</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTOS -->
+        <section id="eventos" class="page-section" aria-labelledby="titulo-eventos">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-eventos">🎉 Eventos Disponibles</h2>
+                </div>
+
+                <div class="eventos-grid">
+				
+                    <article class="evento-card">
+                        <div class="evento-top">
+                            <span>📅 15 de Noviembre, 2025</span>
+                            <h4>Ingeniotic 2025</h4>
+                        </div>
+                        <p>Congreso de tecnología e innovación con expertos nacionales.</p>
+                        <p><strong>Horas libres:</strong> 8 horas</p>
+                        <p>📍 Auditorio Principal UNAB</p>
+                        <span class="status disponible">Disponible</span>
+                        <br><br>
+                        <button class="btn">Registrarse Ahora</button>
+                    </article>
+
+                    <article class="evento-card">
+                        <div class="evento-top">
+                            <span>📅 20-24 de Noviembre, 2025</span>
+                            <h4>UNAB Fest</h4>
+                        </div>
+                        <p>Semana cultural y académica con actividades para toda la comunidad.</p>
+                        <p><strong>Horas libres:</strong> 12 horas</p>
+                        <p>📍 Campus Principal</p>
+                        <span class="status registrado">Registrado</span>
+                        <br><br>
+                        <button class="btn">Ver Detalles</button>
+                    </article>
+					
+					<!-- Evento 3 -->
+					<article class="evento-card">
+					  <div class="evento-top">
+						<span>📅 1-5 de Diciembre, 2025</span>
+						<h4>Semana de Ingeniería</h4>
+					  </div>
+					  <p>Semana académica con talleres prácticos, conferencias y ferias de innovación.</p>
+					  <p><strong>Horas libres:</strong> 10 horas</p>
+					  <p>📍 Facultad de Ingeniería</p>
+					  <span class="status disponible">Disponible</span>
+					  <br><br>
+					  <button class="btn">Registrarse Ahora</button>
+					</article>
+
+					<!-- Evento 4 -->
+					<article class="evento-card">
+					  <div class="evento-top">
+						<span>📅 10-14 de Diciembre, 2025</span>
+						<h4>Ulibro 2025</h4>
+					  </div>
+					  <p>Feria del libro con autores invitados, talleres literarios y obras culturales.</p>
+					  <p><strong>Horas libres:</strong> 4 horas</p>
+					  <p>📍 Biblioteca Central UNAB</p>
+					  <span class="status disponible">Disponible</span>
+					  <br><br>
+					  <button class="btn">Registrarse Ahora</button>
+					</article>
+
+					<!-- Evento 5 -->
+					<article class="evento-card">
+					  <div class="evento-top">
+						<span>📅 Enero, 2026</span>
+						<h4>Vacaciones Recreativas</h4>
+					  </div>
+					  <p>Programa de actividades recreativas y deportivas durante el periodo vacacional.</p>
+					  <p><strong>Horas libres:</strong> 6 horas</p>
+					  <p>📍 Instalaciones Deportivas</p>
+					  <span class="status disponible">Disponible</span>
+					  <br><br>
+					  <button class="btn">Registrarse Ahora</button>
+					</article>
+
+					<!-- Evento 6 -->
+					<article class="evento-card">
+					  <div class="evento-top">
+						<span>📅 18 de Noviembre, 2025</span>
+						<h4>Conferencia de Inteligencia Artificial</h4>
+					  </div>
+					  <p>Conferencia sobre Inteligencia Artificial aplicada a la industria.</p>
+					  <p><strong>Horas libres:</strong> 2 horas</p>
+					  <p>📍 Auditorio 201, Edificio A</p>
+					  <span class="status registrado">Registrado</span>
+					  <br><br>
+					  <button class="btn">Ver Detalles</button>
+					</article>
+					
+                </div>
+            </div>
+        </section>
+		
+			
+
+        <!-- METAS -->
+        <section id="metas" class="page-section" aria-labelledby="titulo-metas">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-metas">🎯 Mis Metas</h2>
+                </div>
+
+                <div class="metas-list" id="metasList">
+                    <div class="meta-item">
+                        <div class="meta-content">
+                            <h4>Entregar proyecto final</h4>
+                            <p>Fecha límite: 30 de Noviembre</p>
+                        </div>
+                        <div>
+                            <input type="checkbox" class="meta-checkbox" aria-label="Marcar meta como completada">
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-content">
+                            <h4>Repasar Matemáticas</h4>
+                            <p>Duración estimada: 6 horas</p>
+                        </div>
+                        <div>
+                            <input type="checkbox" class="meta-checkbox" aria-label="Marcar meta como completada" checked>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="nuevaMetaForm" class="nueva-meta-form" aria-label="Crear nueva meta">
+                    <div class="form-group">
+                        <label for="metaTitulo">Título</label>
+                        <input id="metaTitulo" type="text" placeholder="Nombre de la meta" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="metaDesc">Descripción</label>
+                        <input id="metaDesc" type="text" placeholder="Ej: Fecha límite, tiempo estimado">
+                    </div>
+                    <button class="btn btn-secondary" type="submit">Añadir Meta</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- NOTICIAS -->
+        <section id="noticias" class="page-section" aria-labelledby="titulo-noticias">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-noticias">📰 Noticias Institucionales</h2>
+                </div>
+
+                <div class="noticias-grid">
+                    <article class="noticia-card">
+                        <div class="noticia-header">
+                            <h3>Nueva convocatoria de investigación</h3>
+                            <p class="noticia-fecha">01 Nov 2025</p>
+                        </div>
+                        <div class="noticia-body">
+                            <p>Abierta convocatoria para proyectos de investigación en informática.</p>
+                        </div>
+                    </article>
+
+                    <article class="noticia-card">
+                        <div class="noticia-header">
+                            <h3>Apertura biblioteca 24h</h3>
+                            <p class="noticia-fecha">28 Oct 2025</p>
+                        </div>
+                        <div class="noticia-body">
+                            <p>La biblioteca del campus central abrirá 24 horas durante la semana de finales.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+		
+		 <!-- GALERÍA DE IMÁGENES -->
+        <section id="galeria" class="page-section" aria-labelledby="titulo-galeria">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-galeria">🖼️ Galería de Imágenes</h2>
+                </div>
+
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <img src="img/IMAGEN1.jpg" alt="Clases académicas UNAB">
+                        <p>Clases académicas UNAB</p>
+                    </div>
+
+                    <div class="galeria-item">
+                        <img src="img/IMAGEN2.jpg" alt="UNAB">
+                        <p>UNAB</p>
+                    </div>
+
+                    <div class="galeria-item">
+                        <img src="img/IMAGEN3.jpg" alt="Profesores UNAB">
+                        <p>Profesores UNAB</p>
+                    </div>
+
+                    <div class="galeria-item">
+                        <img src="img/IMAGEN4.jpg" alt="Estudiantes UNAB">
+                        <p>Estudiantes UNAB</p>
+                    </div>
+
+                    <div class="galeria-item">
+                        <img src="img/IMAGEN5.jpg" alt="UNAB">
+                        <p>UNAB</p>
+                    </div>
+
+                    <div class="galeria-item">
+                        <img src="img/IMAGEN6.jpg" alt="Comunidad UNAB">
+                        <p>Comunidad UNAB</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORMACIÓN -->
+        <section id="info" class="page-section" aria-labelledby="titulo-info">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 id="titulo-info">ℹ️ Información y Reglamentos</h2>
+                </div>
+
+                <div class="info-box">
+                    <h3>Reglamentos</h3>
+                    <p>Consulta los reglamentos académicos y administrativos en el portal institucional.</p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">¿Cómo solicitar certificado de notas?</div>
+                    <div class="faq-answer">Ingresa al sistema académico y selecciona "Solicitar certificación".</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Crear Usuario (fuera de main pero en misma página) -->
+    <div id="crearUsuarioModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-crear-usuario" aria-hidden="true">
+        <div class="modal-content modal-crear">
+            <button class="close-btn" id="closeCrearUsuario" aria-label="Cerrar diálogo">×</button>
+            <h3 id="titulo-crear-usuario" class="titulo-modal">Crear Nuevo Usuario</h3>
+            <form id="crearUsuarioForm">
+                <div class="form-group">
+                    <label for="nombreUsuario">Nombre Completo *</label>
+                    <input id="nombreUsuario" type="text" placeholder="Ej: María Fernanda García López" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="codigoUsuario">ID Estudiantil *</label>
+                    <input id="codigoUsuario" type="text" placeholder="Ej: 000200234" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correoUsuario">Correo Institucional *</label>
+                    <input id="correoUsuario" type="email" placeholder="Ej: mgarcia@unab.edu.co" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contrasenaUsuario">Contraseña Temporal *</label>
+                    <input id="contrasenaUsuario" type="password" minlength="8" placeholder="Mínimo 8 caracteres" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="programaUsuario">Programa Académico *</label>
+                    <select id="programaUsuario" required>
+                        <option value="">Seleccionar programa...</option>
+                        <option>Ingeniería de Sistemas</option>
+                        <option>Administración de Empresas</option>
+                        <option>Psicología</option>
+                        <option>Derecho</option>
+                        <option>Comunicación Social</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="semestreUsuario">Semestre *</label>
+                    <select id="semestreUsuario" required>
+                        <option value="">Seleccionar semestre...</option>
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                        <option>5</option><option>6</option><option>7</option><option>8</option>
+                        <option>9</option><option>10</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefonoUsuario">Teléfono *</label>
+                    <input id="telefonoUsuario" type="text" placeholder="Ej: 3001234567" required>
+                </div>
+
+                <button class="btn btn-yellow" type="submit">Crear Usuario</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal Soporte -->
+    <div id="soporteModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="titulo-soporte" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close-btn" id="closeSoporte" aria-label="Cerrar diálogo">×</button>
+            <h3 id="titulo-soporte">Soporte UNAB</h3>
+            <form id="soporteForm">
+                <div class="form-group">
+                    <label for="soporteNombre">Nombre</label>
+                    <input id="soporteNombre" type="text" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="soporteEmail">Correo</label>
+                    <input id="soporteEmail" type="email" placeholder="tu@correo.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="soporteMensaje">Mensaje</label>
+                    <textarea id="soporteMensaje" placeholder="Describe tu solicitud" required></textarea>
+                </div>
+                <div class="success-message" id="soporteSuccess" role="status">Mensaje enviado correctamente</div>
+                <button class="btn" type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© UNAB - Portal Estudiantil</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
